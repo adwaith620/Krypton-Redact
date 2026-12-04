@@ -1,4 +1,5 @@
-import { createCanvas, DOMMatrix } from "@napi-rs/canvas";
+import path from "node:path";
+import { createCanvas, DOMMatrix, Path2D } from "@napi-rs/canvas";
 import { PDFDocument } from "pdf-lib";
 import type {
   AuditManifestEntry,
@@ -44,6 +45,9 @@ function ensureNodeCanvasGlobals(): void {
   const g = globalThis as Record<string, unknown>;
   if (!g.DOMMatrix) {
     g.DOMMatrix = DOMMatrix;
+  }
+  if (!g.Path2D && Path2D) {
+    g.Path2D = Path2D;
   }
 }
 
@@ -196,9 +200,12 @@ export class ForensicRedactionStrategy implements RedactionStrategy {
       }
 
       const pdfjs = await import("pdfjs-dist/legacy/build/pdf.mjs");
+      const standardFontDataUrl =
+        path.join(process.cwd(), "node_modules", "pdfjs-dist", "standard_fonts") +
+        path.sep;
       const loadingTask = pdfjs.getDocument({
         data: new Uint8Array(inputCopy),
-        useSystemFonts: true,
+        standardFontDataUrl,
         isEvalSupported: false,
         verbosity: 0,
       });
