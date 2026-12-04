@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "doc-01",
+    "domain": "HR",
+    "title": "Executive Compensation Offer",
+    "text": "Offer prepared for Elena Rostova on 2026-03-14. Send signed copy to elena.rostova@example.org or call 555-014-8821. SSN 123-45-6789 required for payroll. Address: 418 Mercer Street, Seattle, WA 98109. Role: Principal Cryptography Auditor (Badge HR-8841).",
+    "groundTruth": [
+      {
+        "text": "Elena Rostova",
+        "category": "PERSON",
+        "startOffset": 19,
+        "endOffset": 32
+      },
+      {
+        "text": "2026-03-14",
+        "category": "DATE",
+        "startOffset": 36,
+        "endOffset": 46
+      },
+      {
+        "text": "elena.rostova@example.org",
+        "category": "EMAIL",
+        "startOffset": 68,
+        "endOffset": 93
+      },
+      {
+        "text": "555-014-8821",
+        "category": "PHONE",
+        "startOffset": 102,
+        "endOffset": 114
+      },
+      {
+        "text": "123-45-6789",
+        "category": "SSN",
+        "startOffset": 120,
+        "endOffset": 131
+      },
+      {
+        "text": "418 Mercer Street, Seattle, WA 98109",
+        "category": "ADDRESS",
+        "startOffset": 163,
+        "endOffset": 199
+      },
+      {
+        "text": "Badge HR-8841",
+        "category": "QUASI_ID",
+        "startOffset": 239,
+        "endOffset": 252
+      }
+    ]
+  },
+  {
+    "id": "doc-02",
+    "domain": "HR",
+    "title": "Performance Improvement Memo",
+    "text": "Employee Marcus Vance (marcus.vance@example.com, 555-019-3310) met with HR on 2026-01-22 regarding Q4 attendance. Home address on file: 77 Oakridge Ave, Austin, TX 78701. Employee ID EMP-40291.",
+    "groundTruth": [
+      {
+        "text": "Marcus Vance",
+        "category": "PERSON",
+        "startOffset": 9,
+        "endOffset": 21
+      },
+      {
+        "text": "marcus.vance@example.com",
+        "category": "EMAIL",
+        "startOffset": 23,
+        "endOffset": 47
+      },
+      {
+        "text": "555-019-3310",
+        "category": "PHONE",
+        "startOffset": 49,
+        "endOffset": 61
+      },
+      {
+        "text": "2026-01-22",
+        "category": "DATE",
+        "startOffset": 78,
+        "endOffset": 88
+      },
+      {
+        "text": "77 Oakridge Ave, Austin, TX 78701",
+        "category": "ADDRESS",
+        "startOffset": 136,
+        "endOffset": 169
+      },
+      {
+        "text": "EMP-40291",
+        "category": "QUASI_ID",
+        "startOffset": 183,
+        "endOffset": 192
+      }
+    ]
+  },
+  {
+    "id": "doc-03",
+    "domain": "HR",
+    "title": "Background Screening Clearance",
+    "text": "Candidate Priya Nair cleared screening on 2026-02-11. Contact: priya.nair@example.net, phone (555) 012-7745. Tax ID 234-56-7890. Resides at 902 Cedar Lane, Boston, MA 02116.",
+    "groundTruth": [
+      {
+        "text": "Priya Nair",
+        "category": "PERSON",
+        "startOffset": 10,
+        "endOffset": 20
+      },
+      {
+        "text": "2026-02-11",
+        "category": "DATE",
+        "startOffset": 42,
+        "endOffset": 52
+      },
+      {
+        "text": "priya.nair@example.net",
+        "category": "EMAIL",
+        "startOffset": 63,
+        "endOffset": 85
+      },
+      {
+        "text": "(555) 012-7745",
+        "category": "PHONE",
+        "startOffset": 93,
+        "endOffset": 107
+      },
+      {
+        "text": "234-56-7890",
+        "category": "SSN",
+        "startOffset": 116,
+        "endOffset": 127
+      },
+      {
+        "text": "902 Cedar Lane, Boston, MA 02116",
+        "category": "ADDRESS",
+        "startOffset": 140,
+        "endOffset": 172
+      }
+    ]
+  },
+  {
+    "id": "doc-04",
+    "domain": "HR",
+    "title": "Relocation Reimbursement Form",
+    "text": "Submitted by David Kowalski (d.kowalski@example.org) on 2026-04-05. Moving from 15 Pine Court, Denver, CO 80202. Direct phone 555-018-4490. Cost center badge CC-9102.",
+    "groundTruth": [
+      {
+        "text": "David Kowalski",
+        "category": "PERSON",
+        "startOffset": 13,
+        "endOffset": 27
+      },
+      {
+        "text": "d.kowalski@example.org",
+        "category": "EMAIL",
+        "startOffset": 29,
+        "endOffset": 51
+      },
+      {
+        "text": "2026-04-05",
+        "category": "DATE",
+        "startOffset": 56,
+        "endOffset": 66
+      },
+      {
+        "text": "15 Pine Court, Denver, CO 80202",
+        "category": "ADDRESS",
+        "startOffset": 80,
+        "endOffset": 111
+      },
+      {
+        "text": "555-018-4490",
+        "category": "PHONE",
+        "startOffset": 126,
+        "endOffset": 138
+      },
+      {
+        "text": "CC-9102",
+        "category": "QUASI_ID",
+        "startOffset": 158,
+        "endOffset": 165
+      }
+    ]
+  },
+  {
+    "id": "doc-05",
+    "domain": "HR",
+    "title": "Parental Leave Approval",
+    "text": "Leave approved for Hannah Abbott starting 2026-05-01. Emergency contact: 555-016-9087, email hannah.abbott@example.com. Mailing address: 640 Elmwood Drive, Chicago, IL 60614. Record HR-3190.",
+    "groundTruth": [
+      {
+        "text": "Hannah Abbott",
+        "category": "PERSON",
+        "startOffset": 19,
+        "endOffset": 32
+      },
+      {
+        "text": "2026-05-01",
+        "category": "DATE",
+        "startOffset": 42,
+        "endOffset": 52
+      },
+      {
+        "text": "555-016-9087",
+        "category": "PHONE",
+        "startOffset": 73,
+        "endOffset": 85
+      },
+      {
+        "text": "hannah.abbott@example.com",
+        "category": "EMAIL",
+        "startOffset": 93,
+        "endOffset": 118
+      },
+      {
+        "text": "640 Elmwood Drive, Chicago, IL 60614",
+        "category": "ADDRESS",
+        "startOffset": 137,
+        "endOffset": 173
+      },
+      {
+        "text": "HR-3190",
+        "category": "QUASI_ID",
+        "startOffset": 182,
+        "endOffset": 189
+      }
+    ]
+  },
+  {
+    "id": "doc-06",
+    "domain": "HR",
+    "title": "Contractor Onboarding Packet",
+    "text": "Independent contractor Lucas Meyer (lucas.meyer@example.org, 555-011-6234) onboarded 2026-06-18. SSN 345-67-8901. Office access from 192.0.2.15. Resides at 210 Birch St, Portland, OR 97205.",
+    "groundTruth": [
+      {
+        "text": "Lucas Meyer",
+        "category": "PERSON",
+        "startOffset": 23,
+        "endOffset": 34
+      },
+      {
+        "text": "lucas.meyer@example.org",
+        "category": "EMAIL",
+        "startOffset": 36,
+        "endOffset": 59
+      },
+      {
+        "text": "555-011-6234",
+        "category": "PHONE",
+        "startOffset": 61,
+        "endOffset": 73
+      },
+      {
+        "text": "2026-06-18",
+        "category": "DATE",
+        "startOffset": 85,
+        "endOffset": 95
+      },
+      {
+        "text": "345-67-8901",
+        "category": "SSN",
+        "startOffset": 101,
+        "endOffset": 112
+      },
+      {
+        "text": "192.0.2.15",
+        "category": "IP_ADDRESS",
+        "startOffset": 133,
+        "endOffset": 143
+      },
+      {
+        "text": "210 Birch St, Portland, OR 97205",
+        "category": "ADDRESS",
+        "startOffset": 156,
+        "endOffset": 188
+      }
+    ]
+  },
+  {
+    "id": "doc-07",
+    "domain": "HR",
+    "title": "Exit Interview Summary",
+    "text": "Departing Lead Security Architect Victor Chen completed exit interview on 2026-07-09. Forwarding email: victor.chen@example.net, mobile 555-013-5521. Address: 88 Harbor Blvd, San Diego, CA 92101.",
+    "groundTruth": [
+      {
+        "text": "Victor Chen",
+        "category": "PERSON",
+        "startOffset": 34,
+        "endOffset": 45
+      },
+      {
+        "text": "2026-07-09",
+        "category": "DATE",
+        "startOffset": 74,
+        "endOffset": 84
+      },
+      {
+        "text": "victor.chen@example.net",
+        "category": "EMAIL",
+        "startOffset": 104,
+        "endOffset": 127
+      },
+      {
+        "text": "555-013-5521",
+        "category": "PHONE",
+        "startOffset": 136,
+        "endOffset": 148
+      },
+      {
+        "text": "88 Harbor Blvd, San Diego, CA 92101",
+        "category": "ADDRESS",
+        "startOffset": 159,
+        "endOffset": 194
+      }
+    ]
+  },
+  {
+    "id": "doc-08",
+    "domain": "HR",
+    "title": "Payroll Direct Deposit Update",
+    "text": "Request from Nadia Al-Mansoor (nadia.mansoor@example.org) dated 2026-08-12. SSN 456-78-9012, phone 555-017-8104. Address: 305 Sycamore Way, Atlanta, GA 30308. Payroll ID PAY-7721.",
+    "groundTruth": [
+      {
+        "text": "Nadia Al-Mansoor",
+        "category": "PERSON",
+        "startOffset": 13,
+        "endOffset": 29
+      },
+      {
+        "text": "nadia.mansoor@example.org",
+        "category": "EMAIL",
+        "startOffset": 31,
+        "endOffset": 56
+      },
+      {
+        "text": "2026-08-12",
+        "category": "DATE",
+        "startOffset": 64,
+        "endOffset": 74
+      },
+      {
+        "text": "456-78-9012",
+        "category": "SSN",
+        "startOffset": 80,
+        "endOffset": 91
+      },
+      {
+        "text": "555-017-8104",
+        "category": "PHONE",
+        "startOffset": 99,
+        "endOffset": 111
+      },
+      {
+        "text": "305 Sycamore Way, Atlanta, GA 30308",
+        "category": "ADDRESS",
+        "startOffset": 122,
+        "endOffset": 157
+      },
+      {
+        "text": "PAY-7721",
+        "category": "QUASI_ID",
+        "startOffset": 170,
+        "endOffset": 178
+      }
+    ]
+  },
+  {
+    "id": "doc-09",
+    "domain": "Medical",
+    "title": "Outpatient Intake Note",
+    "text": "Patient: Arthur Pendelton. DOB: 1978-04-19. MRN-882410. Phone: 555-015-2291, email arthur.p@example.org. Address: 112 Willow Creek Rd, Madison, WI 53703. Attending: Dr. Clara Oswald.",
+    "groundTruth": [
+      {
+        "text": "Arthur Pendelton",
+        "category": "PERSON",
+        "startOffset": 9,
+        "endOffset": 25
+      },
+      {
+        "text": "1978-04-19",
+        "category": "DATE",
+        "startOffset": 32,
+        "endOffset": 42
+      },
+      {
+        "text": "MRN-882410",
+        "category": "QUASI_ID",
+        "startOffset": 44,
+        "endOffset": 54
+      },
+      {
+        "text": "555-015-2291",
+        "category": "PHONE",
+        "startOffset": 63,
+        "endOffset": 75
+      },
+      {
+        "text": "arthur.p@example.org",
+        "category": "EMAIL",
+        "startOffset": 83,
+        "endOffset": 103
+      },
+      {
+        "text": "112 Willow Creek Rd, Madison, WI 53703",
+        "category": "ADDRESS",
+        "startOffset": 114,
+        "endOffset": 152
+      },
+      {
+        "text": "Clara Oswald",
+        "category": "PERSON",
+        "startOffset": 169,
+        "endOffset": 181
+      }
+    ]
+  },
+  {
+    "id": "doc-10",
+    "domain": "Medical",
+    "title": "Radiology Referral Order",
+    "text": "Referred patient Sofia Alvarez on 2026-03-28. Contact (555) 014-9932 or sofia.alvarez@example.com. SSN 567-89-0123. Home: 49 Maple Terrace, Miami, FL 33131. Chart ID CHT-5519.",
+    "groundTruth": [
+      {
+        "text": "Sofia Alvarez",
+        "category": "PERSON",
+        "startOffset": 17,
+        "endOffset": 30
+      },
+      {
+        "text": "2026-03-28",
+        "category": "DATE",
+        "startOffset": 34,
+        "endOffset": 44
+      },
+      {
+        "text": "(555) 014-9932",
+        "category": "PHONE",
+        "startOffset": 54,
+        "endOffset": 68
+      },
+      {
+        "text": "sofia.alvarez@example.com",
+        "category": "EMAIL",
+        "startOffset": 72,
+        "endOffset": 97
+      },
+      {
+        "text": "567-89-0123",
+        "category": "SSN",
+        "startOffset": 103,
+        "endOffset": 114
+      },
+      {
+        "text": "49 Maple Terrace, Miami, FL 33131",
+        "category": "ADDRESS",
+        "startOffset": 122,
+        "endOffset": 155
+      },
+      {
+        "text": "CHT-5519",
+        "category": "QUASI_ID",
+        "startOffset": 166,
+        "endOffset": 174
+      }
+    ]
+  },
+  {
+    "id": "doc-11",
+    "domain": "Medical",
+    "title": "Cardiology Discharge Summary",
+    "text": "Patient Samuel Okafor discharged 2026-02-17. Follow-up via 555-018-7712, samuel.okafor@example.net. Residence: 820 Beacon Street, Brookline, MA 02446. MRN-449012.",
+    "groundTruth": [
+      {
+        "text": "Samuel Okafor",
+        "category": "PERSON",
+        "startOffset": 8,
+        "endOffset": 21
+      },
+      {
+        "text": "2026-02-17",
+        "category": "DATE",
+        "startOffset": 33,
+        "endOffset": 43
+      },
+      {
+        "text": "555-018-7712",
+        "category": "PHONE",
+        "startOffset": 59,
+        "endOffset": 71
+      },
+      {
+        "text": "samuel.okafor@example.net",
+        "category": "EMAIL",
+        "startOffset": 73,
+        "endOffset": 98
+      },
+      {
+        "text": "820 Beacon Street, Brookline, MA 02446",
+        "category": "ADDRESS",
+        "startOffset": 111,
+        "endOffset": 149
+      },
+      {
+        "text": "MRN-449012",
+        "category": "QUASI_ID",
+        "startOffset": 151,
+        "endOffset": 161
+      }
+    ]
+  },
+  {
+    "id": "doc-12",
+    "domain": "Medical",
+    "title": "Allergy Clinic Consultation",
+    "text": "Consultation for Mei-Ling Zhou on 2026-05-14. Email mei.zhou@example.org, phone 555-012-3349. Address: 710 Sunset Blvd, Los Angeles, CA 90028. Insurance Member ID INS-99204.",
+    "groundTruth": [
+      {
+        "text": "Mei-Ling Zhou",
+        "category": "PERSON",
+        "startOffset": 17,
+        "endOffset": 30
+      },
+      {
+        "text": "2026-05-14",
+        "category": "DATE",
+        "startOffset": 34,
+        "endOffset": 44
+      },
+      {
+        "text": "mei.zhou@example.org",
+        "category": "EMAIL",
+        "startOffset": 52,
+        "endOffset": 72
+      },
+      {
+        "text": "555-012-3349",
+        "category": "PHONE",
+        "startOffset": 80,
+        "endOffset": 92
+      },
+      {
+        "text": "710 Sunset Blvd, Los Angeles, CA 90028",
+        "category": "ADDRESS",
+        "startOffset": 103,
+        "endOffset": 141
+      },
+      {
+        "text": "INS-99204",
+        "category": "QUASI_ID",
+        "startOffset": 163,
+        "endOffset": 172
+      }
+    ]
+  },
+  {
+    "id": "doc-13",
+    "domain": "Medical",
+    "title": "Physical Therapy Progress Log",
+    "text": "Client Benjamin Carter seen on 2026-06-03. Phone 555-019-4418, ben.carter@example.com. Resides at 332 Chestnut St, Philadelphia, PA 19106. Case PT-6041.",
+    "groundTruth": [
+      {
+        "text": "Benjamin Carter",
+        "category": "PERSON",
+        "startOffset": 7,
+        "endOffset": 22
+      },
+      {
+        "text": "2026-06-03",
+        "category": "DATE",
+        "startOffset": 31,
+        "endOffset": 41
+      },
+      {
+        "text": "555-019-4418",
+        "category": "PHONE",
+        "startOffset": 49,
+        "endOffset": 61
+      },
+      {
+        "text": "ben.carter@example.com",
+        "category": "EMAIL",
+        "startOffset": 63,
+        "endOffset": 85
+      },
+      {
+        "text": "332 Chestnut St, Philadelphia, PA 19106",
+        "category": "ADDRESS",
+        "startOffset": 98,
+        "endOffset": 137
+      },
+      {
+        "text": "PT-6041",
+        "category": "QUASI_ID",
+        "startOffset": 144,
+        "endOffset": 151
+      }
+    ]
+  },
+  {
+    "id": "doc-14",
+    "domain": "Medical",
+    "title": "Laboratory Specimen Report",
+    "text": "Specimen collected for Evelyn Brooks on 2026-07-21. SSN 678-90-1234. Contact 555-016-1189 or evelyn.brooks@example.org. Address: 18 Highland Ave, Columbus, OH 43215. Lab ID LAB-3088.",
+    "groundTruth": [
+      {
+        "text": "Evelyn Brooks",
+        "category": "PERSON",
+        "startOffset": 23,
+        "endOffset": 36
+      },
+      {
+        "text": "2026-07-21",
+        "category": "DATE",
+        "startOffset": 40,
+        "endOffset": 50
+      },
+      {
+        "text": "678-90-1234",
+        "category": "SSN",
+        "startOffset": 56,
+        "endOffset": 67
+      },
+      {
+        "text": "555-016-1189",
+        "category": "PHONE",
+        "startOffset": 77,
+        "endOffset": 89
+      },
+      {
+        "text": "evelyn.brooks@example.org",
+        "category": "EMAIL",
+        "startOffset": 93,
+        "endOffset": 118
+      },
+      {
+        "text": "18 Highland Ave, Columbus, OH 43215",
+        "category": "ADDRESS",
+        "startOffset": 129,
+        "endOffset": 164
+      },
+      {
+        "text": "LAB-3088",
+        "category": "QUASI_ID",
+        "startOffset": 173,
+        "endOffset": 181
+      }
+    ]
+  },
+  {
+    "id": "doc-15",
+    "domain": "Medical",
+    "title": "Telehealth Visit Transcript",
+    "text": "Patient Gabriel Silva connected from 198.51.100.42 on 2026-09-02. Email gabriel.silva@example.net, phone 555-013-8876. Address: 520 Riverfront Dr, Phoenix, AZ 85004.",
+    "groundTruth": [
+      {
+        "text": "Gabriel Silva",
+        "category": "PERSON",
+        "startOffset": 8,
+        "endOffset": 21
+      },
+      {
+        "text": "198.51.100.42",
+        "category": "IP_ADDRESS",
+        "startOffset": 37,
+        "endOffset": 50
+      },
+      {
+        "text": "2026-09-02",
+        "category": "DATE",
+        "startOffset": 54,
+        "endOffset": 64
+      },
+      {
+        "text": "gabriel.silva@example.net",
+        "category": "EMAIL",
+        "startOffset": 72,
+        "endOffset": 97
+      },
+      {
+        "text": "555-013-8876",
+        "category": "PHONE",
+        "startOffset": 105,
+        "endOffset": 117
+      },
+      {
+        "text": "520 Riverfront Dr, Phoenix, AZ 85004",
+        "category": "ADDRESS",
+        "startOffset": 128,
+        "endOffset": 164
+      }
+    ]
+  },
+  {
+    "id": "doc-16",
+    "domain": "Medical",
+    "title": "Pharmacy Prior Authorization",
+    "text": "Authorization for Grace Kim dated 2026-10-11. Phone (555) 017-5501, email grace.kim@example.com. Address: 94 Magnolia St, Charlotte, NC 28202. Rx Group RX-7740.",
+    "groundTruth": [
+      {
+        "text": "Grace Kim",
+        "category": "PERSON",
+        "startOffset": 18,
+        "endOffset": 27
+      },
+      {
+        "text": "2026-10-11",
+        "category": "DATE",
+        "startOffset": 34,
+        "endOffset": 44
+      },
+      {
+        "text": "(555) 017-5501",
+        "category": "PHONE",
+        "startOffset": 52,
+        "endOffset": 66
+      },
+      {
+        "text": "grace.kim@example.com",
+        "category": "EMAIL",
+        "startOffset": 74,
+        "endOffset": 95
+      },
+      {
+        "text": "94 Magnolia St, Charlotte, NC 28202",
+        "category": "ADDRESS",
+        "startOffset": 106,
+        "endOffset": 141
+      },
+      {
+        "text": "RX-7740",
+        "category": "QUASI_ID",
+        "startOffset": 152,
+        "endOffset": 159
+      }
+    ]
+  },
+  {
+    "id": "doc-17",
+    "domain": "Legal",
+    "title": "Incident Witness Deposition",
+    "text": "Witness Jonathan Mercer deposed on 2026-03-07. Contact: j.mercer@example.org, 555-011-9043. Residence: 401 Liberty Plaza, Newark, NJ 07102. Docket CASE-2026-119.",
+    "groundTruth": [
+      {
+        "text": "Jonathan Mercer",
+        "category": "PERSON",
+        "startOffset": 8,
+        "endOffset": 23
+      },
+      {
+        "text": "2026-03-07",
+        "category": "DATE",
+        "startOffset": 35,
+        "endOffset": 45
+      },
+      {
+        "text": "j.mercer@example.org",
+        "category": "EMAIL",
+        "startOffset": 56,
+        "endOffset": 76
+      },
+      {
+        "text": "555-011-9043",
+        "category": "PHONE",
+        "startOffset": 78,
+        "endOffset": 90
+      },
+      {
+        "text": "401 Liberty Plaza, Newark, NJ 07102",
+        "category": "ADDRESS",
+        "startOffset": 103,
+        "endOffset": 138
+      },
+      {
+        "text": "CASE-2026-119",
+        "category": "QUASI_ID",
+        "startOffset": 147,
+        "endOffset": 160
+      }
+    ]
+  },
+  {
+    "id": "doc-18",
+    "domain": "Legal",
+    "title": "Non-Disclosure Agreement",
+    "text": "Executed between Krypton Labs and Rachel Green on 2026-04-16. Notice email: rachel.green@example.com, phone 555-015-7731. Address: 255 Park Row, New York, NY 10038. SSN 789-01-2345.",
+    "groundTruth": [
+      {
+        "text": "Rachel Green",
+        "category": "PERSON",
+        "startOffset": 34,
+        "endOffset": 46
+      },
+      {
+        "text": "2026-04-16",
+        "category": "DATE",
+        "startOffset": 50,
+        "endOffset": 60
+      },
+      {
+        "text": "rachel.green@example.com",
+        "category": "EMAIL",
+        "startOffset": 76,
+        "endOffset": 100
+      },
+      {
+        "text": "555-015-7731",
+        "category": "PHONE",
+        "startOffset": 108,
+        "endOffset": 120
+      },
+      {
+        "text": "255 Park Row, New York, NY 10038",
+        "category": "ADDRESS",
+        "startOffset": 131,
+        "endOffset": 163
+      },
+      {
+        "text": "789-01-2345",
+        "category": "SSN",
+        "startOffset": 169,
+        "endOffset": 180
+      }
+    ]
+  },
+  {
+    "id": "doc-19",
+    "domain": "Legal",
+    "title": "Subpoena Compliance Notice",
+    "text": "Issued to Daniel Cho on 2026-05-25 regarding server access from 203.0.113.88. Email daniel.cho@example.net, tel 555-018-2210. Address: 612 Market St, San Francisco, CA 94105.",
+    "groundTruth": [
+      {
+        "text": "Daniel Cho",
+        "category": "PERSON",
+        "startOffset": 10,
+        "endOffset": 20
+      },
+      {
+        "text": "2026-05-25",
+        "category": "DATE",
+        "startOffset": 24,
+        "endOffset": 34
+      },
+      {
+        "text": "203.0.113.88",
+        "category": "IP_ADDRESS",
+        "startOffset": 64,
+        "endOffset": 76
+      },
+      {
+        "text": "daniel.cho@example.net",
+        "category": "EMAIL",
+        "startOffset": 84,
+        "endOffset": 106
+      },
+      {
+        "text": "555-018-2210",
+        "category": "PHONE",
+        "startOffset": 112,
+        "endOffset": 124
+      },
+      {
+        "text": "612 Market St, San Francisco, CA 94105",
+        "category": "ADDRESS",
+        "startOffset": 135,
+        "endOffset": 173
+      }
+    ]
+  },
+  {
+    "id": "doc-20",
+    "domain": "Legal",
+    "title": "Settlement Release Agreement",
+    "text": "Claimant Olivia Bennett (olivia.bennett@example.org, 555-012-6640) signed on 2026-06-30. Address: 140 Beacon Hill Rd, Richmond, VA 23219. Claim Ref CLM-8832.",
+    "groundTruth": [
+      {
+        "text": "Olivia Bennett",
+        "category": "PERSON",
+        "startOffset": 9,
+        "endOffset": 23
+      },
+      {
+        "text": "olivia.bennett@example.org",
+        "category": "EMAIL",
+        "startOffset": 25,
+        "endOffset": 51
+      },
+      {
+        "text": "555-012-6640",
+        "category": "PHONE",
+        "startOffset": 53,
+        "endOffset": 65
+      },
+      {
+        "text": "2026-06-30",
+        "category": "DATE",
+        "startOffset": 77,
+        "endOffset": 87
+      },
+      {
+        "text": "140 Beacon Hill Rd, Richmond, VA 23219",
+        "category": "ADDRESS",
+        "startOffset": 98,
+        "endOffset": 136
+      },
+      {
+        "text": "CLM-8832",
+        "category": "QUASI_ID",
+        "startOffset": 148,
+        "endOffset": 156
+      }
+    ]
+  },
+  {
+    "id": "doc-21",
+    "domain": "Legal",
+    "title": "Data Breach Notification",
+    "text": "Affected individual Thomas Wright notified on 2026-08-04. Email thomas.wright@example.com, phone 555-014-3198. SSN 890-12-3456. Mailing: 890 Elm Street, Dallas, TX 75201.",
+    "groundTruth": [
+      {
+        "text": "Thomas Wright",
+        "category": "PERSON",
+        "startOffset": 20,
+        "endOffset": 33
+      },
+      {
+        "text": "2026-08-04",
+        "category": "DATE",
+        "startOffset": 46,
+        "endOffset": 56
+      },
+      {
+        "text": "thomas.wright@example.com",
+        "category": "EMAIL",
+        "startOffset": 64,
+        "endOffset": 89
+      },
+      {
+        "text": "555-014-3198",
+        "category": "PHONE",
+        "startOffset": 97,
+        "endOffset": 109
+      },
+      {
+        "text": "890-12-3456",
+        "category": "SSN",
+        "startOffset": 115,
+        "endOffset": 126
+      },
+      {
+        "text": "890 Elm Street, Dallas, TX 75201",
+        "category": "ADDRESS",
+        "startOffset": 137,
+        "endOffset": 169
+      }
+    ]
+  },
+  {
+    "id": "doc-22",
+    "domain": "Legal",
+    "title": "Trademark Assignment Deed",
+    "text": "Assignor Laura Martinez (laura.martinez@example.org) executed deed on 2026-09-15. Phone 555-019-7705. Address: 55 Congress Ave, Austin, TX 78701. Filing TM-4410.",
+    "groundTruth": [
+      {
+        "text": "Laura Martinez",
+        "category": "PERSON",
+        "startOffset": 9,
+        "endOffset": 23
+      },
+      {
+        "text": "laura.martinez@example.org",
+        "category": "EMAIL",
+        "startOffset": 25,
+        "endOffset": 51
+      },
+      {
+        "text": "2026-09-15",
+        "category": "DATE",
+        "startOffset": 70,
+        "endOffset": 80
+      },
+      {
+        "text": "555-019-7705",
+        "category": "PHONE",
+        "startOffset": 88,
+        "endOffset": 100
+      },
+      {
+        "text": "55 Congress Ave, Austin, TX 78701",
+        "category": "ADDRESS",
+        "startOffset": 111,
+        "endOffset": 144
+      },
+      {
+        "text": "TM-4410",
+        "category": "QUASI_ID",
+        "startOffset": 153,
+        "endOffset": 160
+      }
+    ]
+  },
+  {
+    "id": "doc-23",
+    "domain": "Legal",
+    "title": "Power of Attorney Filing",
+    "text": "Principal Henry Wallace appointed agent on 2026-10-20. Contact 555-016-4092, henry.wallace@example.net. Address: 310 Peachtree St, Atlanta, GA 30303. Docket POA-9021.",
+    "groundTruth": [
+      {
+        "text": "Henry Wallace",
+        "category": "PERSON",
+        "startOffset": 10,
+        "endOffset": 23
+      },
+      {
+        "text": "2026-10-20",
+        "category": "DATE",
+        "startOffset": 43,
+        "endOffset": 53
+      },
+      {
+        "text": "555-016-4092",
+        "category": "PHONE",
+        "startOffset": 63,
+        "endOffset": 75
+      },
+      {
+        "text": "henry.wallace@example.net",
+        "category": "EMAIL",
+        "startOffset": 77,
+        "endOffset": 102
+      },
+      {
+        "text": "310 Peachtree St, Atlanta, GA 30303",
+        "category": "ADDRESS",
+        "startOffset": 113,
+        "endOffset": 148
+      },
+      {
+        "text": "POA-9021",
+        "category": "QUASI_ID",
+        "startOffset": 157,
+        "endOffset": 165
+      }
+    ]
+  },
+  {
+    "id": "doc-24",
+    "domain": "Customer Support",
+    "title": "Billing Dispute Ticket",
+    "text": "Customer Kevin Patel reported duplicate charge on 2026-03-19. Email kevin.patel@example.com, phone 555-011-3829. Ship-to: 224 Broadway, Seattle, WA 98101. Ticket TKT-5510.",
+    "groundTruth": [
+      {
+        "text": "Kevin Patel",
+        "category": "PERSON",
+        "startOffset": 9,
+        "endOffset": 20
+      },
+      {
+        "text": "2026-03-19",
+        "category": "DATE",
+        "startOffset": 50,
+        "endOffset": 60
+      },
+      {
+        "text": "kevin.patel@example.com",
+        "category": "EMAIL",
+        "startOffset": 68,
+        "endOffset": 91
+      },
+      {
+        "text": "555-011-3829",
+        "category": "PHONE",
+        "startOffset": 99,
+        "endOffset": 111
+      },
+      {
+        "text": "224 Broadway, Seattle, WA 98101",
+        "category": "ADDRESS",
+        "startOffset": 122,
+        "endOffset": 153
+      },
+      {
+        "text": "TKT-5510",
+        "category": "QUASI_ID",
+        "startOffset": 162,
+        "endOffset": 170
+      }
+    ]
+  },
+  {
+    "id": "doc-25",
+    "domain": "Customer Support",
+    "title": "Account Recovery Escalation",
+    "text": "User Amanda Foster requested MFA reset on 2026-04-22 from IP 192.0.2.99. Email amanda.foster@example.org, tel (555) 018-6102. Address: 78 Oak St, Chicago, IL 60611.",
+    "groundTruth": [
+      {
+        "text": "Amanda Foster",
+        "category": "PERSON",
+        "startOffset": 5,
+        "endOffset": 18
+      },
+      {
+        "text": "2026-04-22",
+        "category": "DATE",
+        "startOffset": 42,
+        "endOffset": 52
+      },
+      {
+        "text": "192.0.2.99",
+        "category": "IP_ADDRESS",
+        "startOffset": 61,
+        "endOffset": 71
+      },
+      {
+        "text": "amanda.foster@example.org",
+        "category": "EMAIL",
+        "startOffset": 79,
+        "endOffset": 104
+      },
+      {
+        "text": "(555) 018-6102",
+        "category": "PHONE",
+        "startOffset": 110,
+        "endOffset": 124
+      },
+      {
+        "text": "78 Oak St, Chicago, IL 60611",
+        "category": "ADDRESS",
+        "startOffset": 135,
+        "endOffset": 163
+      }
+    ]
+  },
+  {
+    "id": "doc-26",
+    "domain": "Customer Support",
+    "title": "Warranty Replacement Claim",
+    "text": "Claimant Carlos Mendez (carlos.mendez@example.net, 555-015-9940) filed on 2026-05-08. Return address: 509 Cedar St, Houston, TX 77002. Serial SN-88410.",
+    "groundTruth": [
+      {
+        "text": "Carlos Mendez",
+        "category": "PERSON",
+        "startOffset": 9,
+        "endOffset": 22
+      },
+      {
+        "text": "carlos.mendez@example.net",
+        "category": "EMAIL",
+        "startOffset": 24,
+        "endOffset": 49
+      },
+      {
+        "text": "555-015-9940",
+        "category": "PHONE",
+        "startOffset": 51,
+        "endOffset": 63
+      },
+      {
+        "text": "2026-05-08",
+        "category": "DATE",
+        "startOffset": 74,
+        "endOffset": 84
+      },
+      {
+        "text": "509 Cedar St, Houston, TX 77002",
+        "category": "ADDRESS",
+        "startOffset": 102,
+        "endOffset": 133
+      },
+      {
+        "text": "SN-88410",
+        "category": "QUASI_ID",
+        "startOffset": 142,
+        "endOffset": 150
+      }
+    ]
+  },
+  {
+    "id": "doc-27",
+    "domain": "Customer Support",
+    "title": "Subscription Cancellation Log",
+    "text": "Subscriber Rebecca Lin cancelled on 2026-06-14. Email rebecca.lin@example.com, phone 555-013-2041. Billing address: 915 Lincoln Rd, Miami Beach, FL 33139. Account ACCT-3109.",
+    "groundTruth": [
+      {
+        "text": "Rebecca Lin",
+        "category": "PERSON",
+        "startOffset": 11,
+        "endOffset": 22
+      },
+      {
+        "text": "2026-06-14",
+        "category": "DATE",
+        "startOffset": 36,
+        "endOffset": 46
+      },
+      {
+        "text": "rebecca.lin@example.com",
+        "category": "EMAIL",
+        "startOffset": 54,
+        "endOffset": 77
+      },
+      {
+        "text": "555-013-2041",
+        "category": "PHONE",
+        "startOffset": 85,
+        "endOffset": 97
+      },
+      {
+        "text": "915 Lincoln Rd, Miami Beach, FL 33139",
+        "category": "ADDRESS",
+        "startOffset": 116,
+        "endOffset": 153
+      },
+      {
+        "text": "ACCT-3109",
+        "category": "QUASI_ID",
+        "startOffset": 163,
+        "endOffset": 172
+      }
+    ]
+  },
+  {
+    "id": "doc-28",
+    "domain": "Customer Support",
+    "title": "Fraud Alert Investigation",
+    "text": "Alert triggered for Steven Baker on 2026-07-29. Login IP 198.51.100.77. Phone 555-017-4430, email steven.baker@example.org. Address: 44 State St, Albany, NY 12207.",
+    "groundTruth": [
+      {
+        "text": "Steven Baker",
+        "category": "PERSON",
+        "startOffset": 20,
+        "endOffset": 32
+      },
+      {
+        "text": "2026-07-29",
+        "category": "DATE",
+        "startOffset": 36,
+        "endOffset": 46
+      },
+      {
+        "text": "198.51.100.77",
+        "category": "IP_ADDRESS",
+        "startOffset": 57,
+        "endOffset": 70
+      },
+      {
+        "text": "555-017-4430",
+        "category": "PHONE",
+        "startOffset": 78,
+        "endOffset": 90
+      },
+      {
+        "text": "steven.baker@example.org",
+        "category": "EMAIL",
+        "startOffset": 98,
+        "endOffset": 122
+      },
+      {
+        "text": "44 State St, Albany, NY 12207",
+        "category": "ADDRESS",
+        "startOffset": 133,
+        "endOffset": 162
+      }
+    ]
+  },
+  {
+    "id": "doc-29",
+    "domain": "Customer Support",
+    "title": "Shipping Address Correction",
+    "text": "Order updated for Emily Watson on 2026-08-19. Email emily.watson@example.net, phone 555-012-8854. New destination: 180 Pearl St, Boulder, CO 80302. Order ORD-6623.",
+    "groundTruth": [
+      {
+        "text": "Emily Watson",
+        "category": "PERSON",
+        "startOffset": 18,
+        "endOffset": 30
+      },
+      {
+        "text": "2026-08-19",
+        "category": "DATE",
+        "startOffset": 34,
+        "endOffset": 44
+      },
+      {
+        "text": "emily.watson@example.net",
+        "category": "EMAIL",
+        "startOffset": 52,
+        "endOffset": 76
+      },
+      {
+        "text": "555-012-8854",
+        "category": "PHONE",
+        "startOffset": 84,
+        "endOffset": 96
+      },
+      {
+        "text": "180 Pearl St, Boulder, CO 80302",
+        "category": "ADDRESS",
+        "startOffset": 115,
+        "endOffset": 146
+      },
+      {
+        "text": "ORD-6623",
+        "category": "QUASI_ID",
+        "startOffset": 154,
+        "endOffset": 162
+      }
+    ]
+  },
+  {
+    "id": "doc-30",
+    "domain": "Customer Support",
+    "title": "Enterprise Onboarding Ticket",
+    "text": "Primary admin Robert Taylor (robert.taylor@example.com, 555-019-1127) onboarded 2026-09-25. Office: 700 Congress Ave, Austin, TX 78701. Tenant ID TNT-2094.",
+    "groundTruth": [
+      {
+        "text": "Robert Taylor",
+        "category": "PERSON",
+        "startOffset": 14,
+        "endOffset": 27
+      },
+      {
+        "text": "robert.taylor@example.com",
+        "category": "EMAIL",
+        "startOffset": 29,
+        "endOffset": 54
+      },
+      {
+        "text": "555-019-1127",
+        "category": "PHONE",
+        "startOffset": 56,
+        "endOffset": 68
+      },
+      {
+        "text": "2026-09-25",
+        "category": "DATE",
+        "startOffset": 80,
+        "endOffset": 90
+      },
+      {
+        "text": "700 Congress Ave, Austin, TX 78701",
+        "category": "ADDRESS",
+        "startOffset": 100,
+        "endOffset": 134
+      },
+      {
+        "text": "TNT-2094",
+        "category": "QUASI_ID",
+        "startOffset": 146,
+        "endOffset": 154
+      }
+    ]
+  }
+]

@@ -1,0 +1,743 @@
+{
+  "generatedAt": "2026-12-04T09:31:08.882Z",
+  "documentCount": 30,
+  "hybridEngineMode": "regex-plus-contextual-assist",
+  "regexBaseline": {
+    "tp": 103,
+    "fp": 0,
+    "fn": 82,
+    "precision": 1,
+    "recall": 0.5568,
+    "f1": 0.7153
+  },
+  "kryptonHybrid": {
+    "tp": 180,
+    "fp": 1,
+    "fn": 5,
+    "precision": 0.9945,
+    "recall": 0.973,
+    "f1": 0.9836
+  },
+  "documents": [
+    {
+      "id": "doc-01",
+      "domain": "HR",
+      "title": "Executive Compensation Offer",
+      "groundTruthCount": 7,
+      "regexDetected": 4,
+      "hybridDetected": 8,
+      "regex": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5714,
+        "f1": 0.7273
+      },
+      "hybrid": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.875,
+        "recall": 1,
+        "f1": 0.9333
+      }
+    },
+    {
+      "id": "doc-02",
+      "domain": "HR",
+      "title": "Performance Improvement Memo",
+      "groundTruthCount": 6,
+      "regexDetected": 3,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-03",
+      "domain": "HR",
+      "title": "Background Screening Clearance",
+      "groundTruthCount": 6,
+      "regexDetected": 4,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1,
+        "recall": 0.6667,
+        "f1": 0.8
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-04",
+      "domain": "HR",
+      "title": "Relocation Reimbursement Form",
+      "groundTruthCount": 6,
+      "regexDetected": 3,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-05",
+      "domain": "HR",
+      "title": "Parental Leave Approval",
+      "groundTruthCount": 6,
+      "regexDetected": 3,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-06",
+      "domain": "HR",
+      "title": "Contractor Onboarding Packet",
+      "groundTruthCount": 7,
+      "regexDetected": 5,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1,
+        "recall": 0.7143,
+        "f1": 0.8333
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1,
+        "recall": 0.8571,
+        "f1": 0.9231
+      }
+    },
+    {
+      "id": "doc-07",
+      "domain": "HR",
+      "title": "Exit Interview Summary",
+      "groundTruthCount": 5,
+      "regexDetected": 3,
+      "hybridDetected": 4,
+      "regex": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1,
+        "recall": 0.6,
+        "f1": 0.75
+      },
+      "hybrid": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1,
+        "recall": 0.8,
+        "f1": 0.8889
+      }
+    },
+    {
+      "id": "doc-08",
+      "domain": "HR",
+      "title": "Payroll Direct Deposit Update",
+      "groundTruthCount": 7,
+      "regexDetected": 4,
+      "hybridDetected": 7,
+      "regex": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5714,
+        "f1": 0.7273
+      },
+      "hybrid": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-09",
+      "domain": "Medical",
+      "title": "Outpatient Intake Note",
+      "groundTruthCount": 7,
+      "regexDetected": 3,
+      "hybridDetected": 7,
+      "regex": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 4,
+        "precision": 1,
+        "recall": 0.4286,
+        "f1": 0.6
+      },
+      "hybrid": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-10",
+      "domain": "Medical",
+      "title": "Radiology Referral Order",
+      "groundTruthCount": 7,
+      "regexDetected": 4,
+      "hybridDetected": 7,
+      "regex": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5714,
+        "f1": 0.7273
+      },
+      "hybrid": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-11",
+      "domain": "Medical",
+      "title": "Cardiology Discharge Summary",
+      "groundTruthCount": 6,
+      "regexDetected": 3,
+      "hybridDetected": 5,
+      "regex": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "hybrid": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1,
+        "recall": 0.8333,
+        "f1": 0.9091
+      }
+    },
+    {
+      "id": "doc-12",
+      "domain": "Medical",
+      "title": "Allergy Clinic Consultation",
+      "groundTruthCount": 6,
+      "regexDetected": 3,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-13",
+      "domain": "Medical",
+      "title": "Physical Therapy Progress Log",
+      "groundTruthCount": 6,
+      "regexDetected": 3,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-14",
+      "domain": "Medical",
+      "title": "Laboratory Specimen Report",
+      "groundTruthCount": 7,
+      "regexDetected": 4,
+      "hybridDetected": 7,
+      "regex": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5714,
+        "f1": 0.7273
+      },
+      "hybrid": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-15",
+      "domain": "Medical",
+      "title": "Telehealth Visit Transcript",
+      "groundTruthCount": 6,
+      "regexDetected": 4,
+      "hybridDetected": 5,
+      "regex": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1,
+        "recall": 0.6667,
+        "f1": 0.8
+      },
+      "hybrid": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1,
+        "recall": 0.8333,
+        "f1": 0.9091
+      }
+    },
+    {
+      "id": "doc-16",
+      "domain": "Medical",
+      "title": "Pharmacy Prior Authorization",
+      "groundTruthCount": 6,
+      "regexDetected": 3,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-17",
+      "domain": "Legal",
+      "title": "Incident Witness Deposition",
+      "groundTruthCount": 6,
+      "regexDetected": 3,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-18",
+      "domain": "Legal",
+      "title": "Non-Disclosure Agreement",
+      "groundTruthCount": 6,
+      "regexDetected": 4,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1,
+        "recall": 0.6667,
+        "f1": 0.8
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-19",
+      "domain": "Legal",
+      "title": "Subpoena Compliance Notice",
+      "groundTruthCount": 6,
+      "regexDetected": 4,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1,
+        "recall": 0.6667,
+        "f1": 0.8
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-20",
+      "domain": "Legal",
+      "title": "Settlement Release Agreement",
+      "groundTruthCount": 6,
+      "regexDetected": 3,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-21",
+      "domain": "Legal",
+      "title": "Data Breach Notification",
+      "groundTruthCount": 6,
+      "regexDetected": 4,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1,
+        "recall": 0.6667,
+        "f1": 0.8
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-22",
+      "domain": "Legal",
+      "title": "Trademark Assignment Deed",
+      "groundTruthCount": 6,
+      "regexDetected": 3,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-23",
+      "domain": "Legal",
+      "title": "Power of Attorney Filing",
+      "groundTruthCount": 6,
+      "regexDetected": 3,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-24",
+      "domain": "Customer Support",
+      "title": "Billing Dispute Ticket",
+      "groundTruthCount": 6,
+      "regexDetected": 3,
+      "hybridDetected": 5,
+      "regex": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "hybrid": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1,
+        "recall": 0.8333,
+        "f1": 0.9091
+      }
+    },
+    {
+      "id": "doc-25",
+      "domain": "Customer Support",
+      "title": "Account Recovery Escalation",
+      "groundTruthCount": 6,
+      "regexDetected": 4,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1,
+        "recall": 0.6667,
+        "f1": 0.8
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-26",
+      "domain": "Customer Support",
+      "title": "Warranty Replacement Claim",
+      "groundTruthCount": 6,
+      "regexDetected": 3,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-27",
+      "domain": "Customer Support",
+      "title": "Subscription Cancellation Log",
+      "groundTruthCount": 6,
+      "regexDetected": 3,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-28",
+      "domain": "Customer Support",
+      "title": "Fraud Alert Investigation",
+      "groundTruthCount": 6,
+      "regexDetected": 4,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1,
+        "recall": 0.6667,
+        "f1": 0.8
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-29",
+      "domain": "Customer Support",
+      "title": "Shipping Address Correction",
+      "groundTruthCount": 6,
+      "regexDetected": 3,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    },
+    {
+      "id": "doc-30",
+      "domain": "Customer Support",
+      "title": "Enterprise Onboarding Ticket",
+      "groundTruthCount": 6,
+      "regexDetected": 3,
+      "hybridDetected": 6,
+      "regex": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1,
+        "recall": 0.5,
+        "f1": 0.6667
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    }
+  ]
+}
